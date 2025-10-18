@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# SQLite database
+*.db
+
+# Docker
+*.dockerignore
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
